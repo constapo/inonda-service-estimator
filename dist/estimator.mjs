@@ -1,7 +1,7 @@
 // INONDA budget planner for potential customers: one-off jobs only.
 // Maintenance, management, cleaning, garden care, contract and urgent repairs are
 // contract work and deliberately excluded. All prices include materials,
-// installation and 19% VAT. Unit rates, complexity extras and the commercial
+// installation. Unit rates, complexity extras and the commercial
 // factor are internal and must never be shown in the page, PDF or WhatsApp text.
 import {getLocale} from './i18n.mjs';
 export const VAT_RATE=19;
