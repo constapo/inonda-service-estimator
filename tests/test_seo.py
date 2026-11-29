@@ -25,7 +25,7 @@ class SearchTests(unittest.TestCase):
         self.assertTrue(app['isAccessibleForFree'])
         self.assertNotIn('offers',app)
         self.assertEqual(len(app['inLanguage']),6)
-        self.assertIn('19% VAT',app['description'])
+        self.assertNotIn('VAT',app['description'])
 
     def test_public_tokens_and_schema_survive_regeneration_once(self):
         src='<html><head></head><body>Budget</body></html>'
