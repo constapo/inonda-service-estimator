@@ -1,0 +1,24 @@
+# INONDA LTD service estimator (inonda.homes)
+
+> Free online budget planner from INONDA LTD, a property maintenance, repair and renovation company in Cyprus. Visitors choose jobs by title, set quantities and the town of the job, and get an editable planning estimate with one price per job and one total. Figures are planning estimates, not quotations: the final price is confirmed in a written offer after an on-site inspection. Available in Greek, English, Russian, Ukrainian, Hebrew and Romanian. No account, login or contact details needed.
+
+Key facts:
+
+- Company: INONDA LTD, registration HE 490415, Strovolos, Nicosia, Cyprus. Service area: all of Cyprus
+- Contacts: Irina (director) +357 94 091 616 and Constantin (technician) +357 94 091 613, both on WhatsApp and Viber; email inonda2026@outlook.com
+- How we work: call, on-site inspection, then a written offer with the full final price. INONDA supplies all materials
+- The planner covers one-off jobs of more than one day. Maintenance, property management, small repairs and urgent repairs are offered only under a maintenance contract and are not in the planner
+- Other company websites: https://www.inonda.org/ (maintenance, repairs and renovation) and https://www.inonda.site/ (property management)
+
+## Planner pages
+
+- [Planner (Greek)](https://www.inonda.homes/)
+- [Planner (English)](https://www.inonda.homes/en/)
+- [Planner (Russian)](https://www.inonda.homes/ru/)
+- [Planner (Ukrainian)](https://www.inonda.homes/uk/)
+- [Planner (Hebrew)](https://www.inonda.homes/he/)
+- [Planner (Romanian)](https://www.inonda.homes/ro/)
+
+## Optional
+
+- [Sitemap](https://www.inonda.homes/sitemap.xml)
